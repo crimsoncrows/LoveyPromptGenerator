@@ -1,0 +1,67 @@
+body{
+    font-family: Google Sans;
+    height: 100vh;
+    overflow-x:hidden;
+    width: 100vw;
+    background: #ffffff;
+    background: radial-gradient(circle, rgba(255, 255, 255, 1) 0%, rgba(252, 215, 215, 1) 100%);
+}
+
+h1{
+    font-weight: bolder;
+    font-size: 40px;
+    color:#992c3e;
+    letter-spacing: -2px;
+
+}
+
+
+#submit-prompt, .result{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+
+input{
+    font-family: Google Sans;
+    font-size: 15x;
+    width: 500px;
+    height: 30px;
+    border-radius: 100px;
+    text-indent: 20px;
+    outline: none;
+    border: 1px solid pink;
+    
+}
+
+button{
+    width: 250px;
+    height:40px;
+    background-color: palevioletred;
+    outline: none;
+    border:none;
+    color:white;
+    font-size:15px;
+    font-family: Google sans;
+    border-radius: 40px;
+    cursor:pointer;
+}
+
+p{
+    position: relative;
+    bottom: 60px;
+    color:rgb(168, 116, 116);
+    border: 5px dashed pink;
+    border-radius: 40px;
+    padding: 50px;
+}
+
+h4{
+    font-weight: lighter;
+    font-size: 40px;
+    color:#bf7b86;
+    letter-spacing: -2px;
+
+}
